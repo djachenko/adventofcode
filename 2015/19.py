@@ -1,5 +1,5 @@
 from framework.aoc import *
-from utils.funcs import find_all
+from framework.funcs import find_all
 
 REPLACEMENTS = list(tuple(line.split(" => ")) for line in INPUT.blocks[0])
 MOLECULE = INPUT.blocks[1][0]
