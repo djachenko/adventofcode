@@ -1,6 +1,6 @@
 from abc import abstractmethod
 from dataclasses import dataclass
-from typing import Iterable, Tuple, Dict
+from typing import Iterable, Dict
 
 from framework.aoc import *
 from framework.aoc import INPUT
@@ -103,7 +103,7 @@ class GateVisitor:
 
 
 class EvaluateVisitor(GateVisitor):
-    @lru_cache(maxsize=None)
+    @cache
     def visit(self, root: str) -> int:
         if root not in self.mapping:
             return int(root)
@@ -139,7 +139,7 @@ gates = list(parse_gates())
 ROUNDER = 2 ** 16 - 1
 
 
-@lru_cache()
+@cache
 def star1() -> Output:
     mapping = dict(gates)
     visitor = EvaluateVisitor(mapping)
