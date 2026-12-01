@@ -1,10 +1,10 @@
 from framework.aoc import *
-from utils.structures import Direction, Point
+from framework.structures import Direction, Point
 
 INSTRUCTIONS = INPUT.line.split(", ")
 
 
-def __parse_command(direction: Direction, instruction: str) -> (Direction, int):
+def __parse_command(direction: Direction, instruction: str) -> Tuple[Direction, int]:
     command = instruction[0]
     step_count = int(instruction[1:])
 
@@ -46,6 +46,8 @@ def star2() -> Output:
                 visited_points.add(point)
             else:
                 return point.manhattan()
+
+    return None
 
 
 if __name__ == '__main__':
