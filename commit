@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+if [[ $# -ne 2 ]]; then
+    echo "Usage: $0 <year> <day>"
+    exit 1
+fi
+
+year="$1"
+day=$(printf "%02d" "$((10#$2))")
+
+file="$year/$day.py"
+message="$year: day $day"
+
+if [[ ! -f "$file" ]]; then
+    echo "File not found: $file"
+    exit 1
+fi
+
+git add -- "$file"
+
+if git diff --cached --quiet -- "$file"; then
+    echo "No changes to commit: $file"
+    exit 0
+fi
+
+git commit -m "$message" -- "$file"
