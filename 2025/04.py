@@ -5,7 +5,7 @@ from framework.aoc import *
 from framework.funcs import count_if
 from framework.structures import Point, Field
 
-FIELD = INPUT.FIELD()
+FIELD = INPUT.field()
 ROLL = "@"
 
 
