@@ -1,8 +1,7 @@
 from dataclasses import dataclass
-from typing import Self
 
 from framework.aoc import *
-from utils.funcs import reverse_dict
+from framework.funcs import reverse_dict
 
 
 @dataclass(frozen=True)
@@ -13,7 +12,7 @@ class Deer:
     rest_time: int
 
     @classmethod
-    def parse(cls, line: str) -> Self:
+    def parse(cls, line: str) -> Deer:
         words = line.split()
 
         name = words[0]
