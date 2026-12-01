@@ -1,7 +1,7 @@
 from string import ascii_lowercase
 
 from framework.aoc import *
-from utils.funcs import count_if
+from framework.funcs import count_if
 
 
 def __next_password(password: str) -> str:
@@ -40,7 +40,7 @@ def __next_valid_password(expired_password: str) -> str:
     return password
 
 
-@lru_cache()
+@cache
 def star1() -> Output:
     return __next_valid_password(INPUT.line)
 
