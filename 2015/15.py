@@ -1,13 +1,12 @@
 from collections import defaultdict
-from functools import cache
-from typing import Dict, Iterable
+from typing import Iterable
 
 from frozendict import frozendict
 
 from framework.aoc import *
-from utils.funcs import mul
+from framework.funcs import mul
 
-Ingredient = Dict[str, int]
+Ingredient = frozendict[str, int]
 
 
 def __parse_ingredients() -> Iterable[Ingredient]:
