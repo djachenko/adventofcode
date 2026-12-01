@@ -1,7 +1,7 @@
 from copy import copy
 
 from framework.aoc import *
-from utils.structures import Point, Direction
+from framework.structures import Point, Direction
 
 
 def star1() -> Output:
