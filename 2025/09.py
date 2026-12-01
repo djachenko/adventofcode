@@ -1,4 +1,3 @@
-from collections import defaultdict
 from dataclasses import dataclass
 from functools import cached_property
 from itertools import product
@@ -112,7 +111,6 @@ def check_verticals(a: Point, b: Point, sides: List[Segment]) -> bool:
         if max_y <= side.min_y:
             continue
 
-        # print(f"v ({side.a.x}, {side.a.y}) - ({side.b.x}, {side.b.y}); {min_x}, {max_x}; {min_y}, {max_y}")
         return False
 
     return True
