@@ -1,5 +1,5 @@
 from itertools import permutations
-from typing import Iterable, Tuple, List, Dict
+from typing import Iterable, List, Dict
 
 from framework.aoc import *
 
