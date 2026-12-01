@@ -27,6 +27,8 @@ def star2() -> Output:
         if result < 0:
             return i + 1
 
+    return None
+
 
 if __name__ == '__main__':
     run(star1, star2)
