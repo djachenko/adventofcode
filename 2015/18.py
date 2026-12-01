@@ -2,8 +2,8 @@ from copy import copy
 from typing import List
 
 from framework.aoc import *
-from utils.funcs import count_if
-from utils.structures import Field, Point
+from framework.funcs import count_if
+from framework.structures import Field, Point
 
 FIELD = INPUT.field()
 STEPS = 100
@@ -24,7 +24,7 @@ def __life(eternal_points: List[Point]) -> Output:
         for point in FIELD:
             point = Point.from_tuple(point)
 
-            count = count_if(point.neighbours_8, lambda n: current_field[n] == ON)
+            count = count_if(point.adjacent_neighbours(1), lambda n: current_field[n] == ON)
 
             current_state = current_field[point] == ON
 
