@@ -38,7 +38,6 @@ def star2() -> Output:
                 parts = list(chunks(str_id, part_len))
 
                 if same(parts):
-                    print(i)
                     result += i
 
                     break
